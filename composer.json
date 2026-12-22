@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/scheduler",
+    "name": "pengdeyou/phpboot-scheduler",
     "description": "PHP 家族的 定时任务调度统一抽象：cron 解析/下一次触发、misfire 与并发策略、分片与幂等、异常隔离（对齐家族 SCHEDULER-BEHAVIOR 规范 H01~H20）",
     "type": "library",
     "license": "Apache-2.0",
